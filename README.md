@@ -7,4 +7,4 @@ A landing page built with HTML and CSS for The Odin Project’s Foundations cour
 There is a live demo on [vercel](https://nthedev-donut-shop.vercel.app)
 
 # AI Usage
-All code is human written. Some images may be AI generated.
+All code is human written. Some images and text (headline, subtext,etc.) may be AI generated.
